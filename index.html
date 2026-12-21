@@ -1,0 +1,2147 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nayana M.M | MBA Finance & Marketing — Digital Portfolio</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#040814',
+              900: '#0B1120',
+              800: '#111A2E',
+              700: '#1A2744',
+            },
+            royal: {
+              600: '#1D4ED8',
+              500: '#2563EB',
+              400: '#3B82F6',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0B1120;
+      color: #F8FAFC;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .hero-dots {
+      background-image: radial-gradient(rgba(59, 130, 246, 0.14) 1px, transparent 1px);
+      background-size: 26px 26px;
+    }
+    .dark-card {
+      background: rgba(17, 26, 46, 0.88);
+      border: 1px solid rgba(59, 130, 246, 0.18);
+      backdrop-filter: blur(12px);
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .dark-card:hover {
+      border-color: rgba(59, 130, 246, 0.5);
+      box-shadow: 0 12px 30px -10px rgba(37, 99, 235, 0.3);
+    }
+    .light-card {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      box-shadow: 0 4px 20px -4px rgba(15, 23, 42, 0.05);
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .light-card:hover {
+      border-color: #93C5FD;
+      box-shadow: 0 14px 30px -8px rgba(37, 99, 235, 0.12);
+      transform: translateY(-2px);
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #0B1120; }
+    ::-webkit-scrollbar-thumb { background: #1E293B; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #2563EB; }
+
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #FFFFFF !important; color: #0F172A !important; }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-600 selection:text-white">
+
+  <!-- ==================== STICKY HEADER NAVIGATION ==================== -->
+  <header class="sticky top-0 z-40 bg-navy-900/95 backdrop-blur-md border-b border-slate-800/80 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Brand Title (Text Only — No Duplicate Photo) -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-9 h-9 rounded-lg bg-blue-600 flex items-center justify-center text-white font-display font-extrabold text-sm shadow-md shadow-blue-600/30 group-hover:bg-blue-500 transition-colors">
+            NM
+          </div>
+          <div class="leading-tight">
+            <span class="block font-display font-extrabold text-white text-xs sm:text-sm tracking-wide uppercase">NAYANA M.M</span>
+            <span class="block text-[10px] text-slate-400 font-semibold tracking-wider uppercase">MBA CANDIDATE • FINANCE & MARKETING</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden xl:flex items-center gap-5 text-[11px] font-bold tracking-wider uppercase text-slate-300">
+          <a href="#home" class="hover:text-blue-400 transition-colors">HOME</a>
+          <a href="#about" class="hover:text-blue-400 transition-colors">ABOUT</a>
+          <a href="#journey" class="hover:text-blue-400 transition-colors">JOURNEY</a>
+          <a href="#experience" class="hover:text-blue-400 transition-colors">EXPERIENCE</a>
+          <a href="#projects" class="hover:text-blue-400 transition-colors">PROJECTS</a>
+          <a href="#skills" class="hover:text-blue-400 transition-colors">SKILLS</a>
+          <a href="#education" class="hover:text-blue-400 transition-colors">EDUCATION</a>
+          <a href="#certifications" class="hover:text-blue-400 transition-colors">CERTIFICATIONS</a>
+          <a href="#contact" class="hover:text-blue-400 transition-colors">CONTACT</a>
+        </nav>
+
+        <!-- Right Actions -->
+        <div class="flex items-center gap-2.5">
+          <button onclick="openEditModal()" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[11px] font-semibold text-slate-300 hover:text-white bg-slate-800/90 hover:bg-slate-700 border border-slate-700 transition-all">
+            <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5 text-blue-400"></i>
+            <span>EDIT LINKS</span>
+          </button>
+          <button onclick="openResumeModal()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-bold text-white bg-blue-600 hover:bg-blue-500 shadow-lg shadow-blue-600/30 transition-all">
+            <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+            <span>VIEW CV</span>
+          </button>
+          <button id="mobile-menu-toggle" class="xl:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800" aria-label="Open menu">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="hidden xl:hidden bg-navy-900 border-b border-slate-800 px-4 py-4 space-y-1.5">
+      <div class="grid grid-cols-2 gap-1.5 text-xs font-semibold">
+        <a href="#home" class="px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800">HOME</a>
+        <a href="#about" class="px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800">ABOUT</a>
+        <a href="#journey" class="px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800">JOURNEY</a>
+        <a href="#experience" class="px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800">EXPERIENCE</a>
+        <a href="#projects" class="px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800">PROJECTS</a>
+        <a href="#skills" class="px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800">SKILLS</a>
+        <a href="#education" class="px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800">EDUCATION</a>
+        <a href="#certifications" class="px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800">CERTIFICATIONS</a>
+        <a href="#contact" class="px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800 col-span-2">CONTACT & PROFILES</a>
+      </div>
+      <button onclick="openEditModal()" class="w-full mt-2 py-2 px-3 rounded-lg bg-slate-800 text-blue-400 text-xs font-semibold flex items-center justify-center gap-1.5 border border-slate-700">
+        <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i> Update Profile URLs
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== SECTION 1: HERO SECTION (DEEP NAVY — ONLY PROFILE PHOTO) ==================== -->
+  <section id="home" class="relative bg-navy-900 hero-dots pt-10 pb-14 md:pt-16 md:pb-20 border-b border-slate-800/80">
+    <div class="absolute top-16 left-10 w-80 h-80 bg-blue-600/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        
+        <!-- Left Column -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-800 border border-blue-500/30 text-blue-400 text-[11px] font-bold tracking-wider uppercase">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            OPEN TO FINANCE & MARKETING ROLES
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-display font-extrabold text-white tracking-tight leading-[1.1]">
+            Nayana M.M
+          </h1>
+
+          <p class="text-base sm:text-lg font-semibold text-blue-400">
+            MBA | Finance & Marketing • Business Analytics & Brand Strategy
+          </p>
+
+          <p class="text-lg sm:text-xl font-display font-bold text-slate-100 italic">
+            "Bridging Financial Precision with Market Growth, One Insight at a Time."
+          </p>
+
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed max-w-2xl">
+            An MBA candidate specializing in Finance & Marketing at Lovely Professional University with a B.Com Finance foundation (8.2 CGPA), building practical expertise across financial modeling, BI dashboard visualization, digital marketing campaigns, and corporate case analysis.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#journey" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold tracking-wider uppercase shadow-lg shadow-blue-600/30 transition-all">
+              <span>EXPLORE MY JOURNEY</span>
+              <i data-lucide="arrow-down" class="w-4 h-4"></i>
+            </a>
+            <button onclick="openResumeModal()" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-navy-800 hover:bg-slate-800 text-white text-xs font-bold tracking-wider uppercase border border-slate-700 transition-all">
+              <i data-lucide="file-text" class="w-4 h-4 text-blue-400"></i>
+              <span>VIEW RESUME / CV</span>
+            </button>
+          </div>
+
+          <!-- Quick Integrated Profile Badges -->
+          <div class="flex flex-wrap items-center gap-2 pt-1">
+            <a id="hero-linkedin" href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-navy-800/90 hover:bg-blue-600/20 border border-slate-800 hover:border-blue-500/40 text-xs text-slate-300 hover:text-white transition-all">
+              <i data-lucide="linkedin" class="w-3.5 h-3.5 text-blue-400"></i> LinkedIn
+            </a>
+            <a id="hero-bsmart" href="https://bsmart.in" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-navy-800/90 hover:bg-blue-600/20 border border-slate-800 hover:border-blue-500/40 text-xs text-slate-300 hover:text-white transition-all">
+              <i data-lucide="briefcase" class="w-3.5 h-3.5 text-blue-400"></i> BSmart Cases
+            </a>
+            <button onclick="openProjectModal('people-connect')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-navy-800/90 hover:bg-blue-600/20 border border-slate-800 hover:border-blue-500/40 text-xs text-slate-300 hover:text-white transition-all">
+              <i data-lucide="layout-dashboard" class="w-3.5 h-3.5 text-emerald-400"></i> Live BI Dashboard
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Column: Single Crisp Portrait Card (me.jpeg) -->
+        <div class="lg:col-span-5">
+          <div class="relative max-w-sm mx-auto lg:ml-auto rounded-3xl bg-navy-800 border border-slate-700/80 p-3 shadow-2xl shadow-blue-950/60">
+            <div class="relative rounded-2xl overflow-hidden bg-slate-200 aspect-[4/4.6] group">
+              <img
+                id="hero-portrait-img"
+                src="me.jpeg"
+                alt="Nayana M.M — MBA Candidate in Finance & Marketing"
+                class="w-full h-full object-cover object-top"
+                onerror="handleImageFallback(this)"
+              />
+              
+              <!-- Subtle Hover Camera Trigger to Swap/Persist Portrait Locally -->
+              <label for="portrait-upload" title="Replace or load portrait photo" class="opacity-0 group-hover:opacity-100 focus-within:opacity-100 absolute top-3 right-3 cursor-pointer inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-navy-900/85 hover:bg-blue-600 text-white text-[11px] font-semibold border border-slate-700 backdrop-blur-md transition-all shadow-lg">
+                <i data-lucide="camera" class="w-3.5 h-3.5 text-blue-400"></i>
+                <span>Change Photo</span>
+              </label>
+              <input id="portrait-upload" type="file" accept="image/*" class="hidden" onchange="handlePhotoUpload(event)" />
+
+              <!-- Bottom Glass Caption Bar -->
+              <div class="absolute bottom-3 left-3 right-3 rounded-xl bg-navy-900/90 backdrop-blur-md border border-slate-700/80 px-4 py-3 flex items-center justify-between">
+                <div>
+                  <h2 class="text-sm font-display font-bold text-white">Nayana M.M</h2>
+                  <p class="text-[11px] text-slate-300">MBA Candidate • Lovely Professional University</p>
+                </div>
+                <a href="#about" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-blue-600 flex items-center justify-center text-slate-300 hover:text-white transition-colors" title="View Profile Details">
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4-Card KPI Strip -->
+      <div class="mt-10 grid grid-cols-2 lg:grid-cols-4 gap-3.5">
+        <div class="dark-card rounded-2xl p-4 sm:p-5">
+          <span class="text-[10px] font-bold uppercase tracking-widest text-blue-400 block">ACADEMICS</span>
+          <div class="mt-1 text-base sm:text-lg font-display font-extrabold text-white">MBA (LPU)</div>
+          <p class="text-xs text-slate-400 mt-0.5">B.Com Finance (8.2 CGPA)</p>
+        </div>
+        <div class="dark-card rounded-2xl p-4 sm:p-5">
+          <span class="text-[10px] font-bold uppercase tracking-widest text-blue-400 block">SPECIALIZATION</span>
+          <div class="mt-1 text-base sm:text-lg font-display font-extrabold text-white">Finance & Marketing</div>
+          <p class="text-xs text-slate-400 mt-0.5">Corporate Modeling & Brand Growth</p>
+        </div>
+        <div class="dark-card rounded-2xl p-4 sm:p-5">
+          <span class="text-[10px] font-bold uppercase tracking-widest text-blue-400 block">CREDENTIALS</span>
+          <div class="mt-1 text-base sm:text-lg font-display font-extrabold text-white">10+ Certifications</div>
+          <p class="text-xs text-slate-400 mt-0.5">CFI, IIM Calcutta & LinkedIn</p>
+        </div>
+        <div class="dark-card rounded-2xl p-4 sm:p-5">
+          <span class="text-[10px] font-bold uppercase tracking-widest text-blue-400 block">LEADERSHIP</span>
+          <div class="mt-1 text-base sm:text-lg font-display font-extrabold text-white">NSS Secretary</div>
+          <p class="text-xs text-slate-400 mt-0.5">& +2 School Leader</p>
+        </div>
+      </div>
+
+      <div class="mt-8 text-center">
+        <a href="#about" class="inline-flex flex-col items-center gap-1 text-[10px] font-bold uppercase tracking-widest text-slate-400 hover:text-blue-400 transition-colors">
+          <span>SCROLL TO EXPLORE</span>
+          <i data-lucide="chevron-down" class="w-4 h-4 animate-bounce"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 2: WHO AM I? & KEY PILLARS (CRISP WHITE — NO DUPLICATE PHOTO) ==================== -->
+  <section id="about" class="bg-white text-slate-900 py-16 md:py-24 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Centered Header -->
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-blue-50 text-blue-600 text-[11px] font-bold uppercase tracking-widest">
+          <i data-lucide="user" class="w-3.5 h-3.5"></i> BACKGROUND & CAREER ASPIRATION
+        </span>
+        <h2 class="mt-3 text-3xl sm:text-4xl font-display font-extrabold text-slate-900 tracking-tight">
+          WHO AM I?
+        </h2>
+      </div>
+
+      <!-- Executive Aspiration & Academic/Practical Snapshot -->
+      <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Left Academic & Credential Snapshot Card (No Second Photo) -->
+        <div class="lg:col-span-4 light-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between bg-slate-50/70">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-navy-900 text-white text-[11px] font-bold uppercase tracking-wider">
+              <i data-lucide="compass" class="w-3.5 h-3.5 text-blue-400"></i>
+              <span>EXECUTIVE SNAPSHOT</span>
+            </div>
+            <h3 class="mt-4 text-xl font-display font-bold text-slate-900">Nayana M.M</h3>
+            <p class="text-xs font-semibold text-blue-600 mt-0.5">MBA Candidate — Finance & Marketing</p>
+            <p class="text-xs text-slate-500 mt-0.5">Lovely Professional University, Punjab</p>
+            <p class="text-xs text-slate-500 mt-0.5">Kozhikode, Kerala • Open to Relocation</p>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-slate-200 grid grid-cols-2 gap-3">
+            <div class="rounded-2xl bg-white border border-slate-200/80 p-3.5 text-center">
+              <span class="block text-2xl font-display font-extrabold text-blue-600">8.2</span>
+              <span class="text-[11px] font-medium text-slate-500">B.Com CGPA</span>
+            </div>
+            <div class="rounded-2xl bg-white border border-slate-200/80 p-3.5 text-center">
+              <span class="block text-2xl font-display font-extrabold text-blue-600">4+</span>
+              <span class="text-[11px] font-medium text-slate-500">Core Projects</span>
+            </div>
+            <div class="rounded-2xl bg-white border border-slate-200/80 p-3.5 text-center">
+              <span class="block text-2xl font-display font-extrabold text-blue-600">5 Mo</span>
+              <span class="text-[11px] font-medium text-slate-500">Industry Intern</span>
+            </div>
+            <div class="rounded-2xl bg-white border border-slate-200/80 p-3.5 text-center">
+              <span class="block text-2xl font-display font-extrabold text-blue-600">30+h</span>
+              <span class="text-[11px] font-medium text-slate-500">Certified Training</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Career Aspiration & Sub-Cards -->
+        <div class="lg:col-span-8 space-y-5">
+          <div class="light-card rounded-3xl p-6 sm:p-8 border-l-4 border-l-blue-600">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-blue-600 block mb-2">
+              CAREER ASPIRATION & PROFESSIONAL INTRODUCTION
+            </span>
+            <p class="text-base sm:text-lg text-slate-700 leading-relaxed font-medium">
+              "I am Nayana M.M, an MBA candidate specializing in <strong class="text-slate-900">Finance and Marketing</strong> at Lovely Professional University, building on a <strong class="text-slate-900">B.Com in Finance (8.2 CGPA)</strong> from Providence Women's College, Kozhikode. My career aspiration is to connect financial statement analysis and valuation fundamentals with data-backed brand and digital marketing strategy—using Excel, Power BI, and structured case research to support sound commercial decisions."
+            </p>
+            <p class="mt-3 text-xs sm:text-sm text-slate-500 leading-relaxed">
+              Current Focus Area: Strengthening corporate financial modeling, interactive KPI reporting, and commercial go-to-market case analysis for analyst and management trainee roles.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div class="light-card rounded-2xl p-5">
+              <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-blue-600 mb-1.5">
+                <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+                <span>ACADEMIC FOUNDATION</span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                MBA (Finance & Marketing) at LPU, B.Com Finance (8.2 CGPA) from Calicut University, and Grade A Diploma in Computer Application (SCOLE-Kerala).
+              </p>
+            </div>
+            <div class="light-card rounded-2xl p-5">
+              <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-blue-600 mb-1.5">
+                <i data-lucide="briefcase" class="w-4 h-4"></i>
+                <span>APPLIED EXPOSURE</span>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                5-month Digital Marketing internship at Networkz Systems, CFI Corporate Finance modeling, interactive BI dashboards, and BSmart corporate case studies.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- What I Bring — Concise & Grounded -->
+      <div class="mt-16">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+          <h3 class="text-xl font-display font-bold text-slate-900">What I Bring</h3>
+          <span class="text-xs text-slate-400">Core strengths developed through academics, internships & campus leadership</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div class="light-card rounded-2xl p-5">
+            <div class="flex items-center justify-between mb-3">
+              <div class="w-9 h-9 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center">
+                <i data-lucide="calculator" class="w-4 h-4"></i>
+              </div>
+              <span class="text-xs font-display font-bold text-slate-300">01</span>
+            </div>
+            <h4 class="text-sm font-display font-bold text-slate-900 uppercase">FINANCIAL MODELING & ANALYSIS</h4>
+            <p class="mt-1.5 text-xs sm:text-sm text-slate-600">
+              Financial statement reading, ratio analysis, and basic 3-statement forecasting in Excel.
+            </p>
+          </div>
+
+          <div class="light-card rounded-2xl p-5">
+            <div class="flex items-center justify-between mb-3">
+              <div class="w-9 h-9 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center">
+                <i data-lucide="pie-chart" class="w-4 h-4"></i>
+              </div>
+              <span class="text-xs font-display font-bold text-slate-300">02</span>
+            </div>
+            <h4 class="text-sm font-display font-bold text-slate-900 uppercase">DATA VISUALIZATION & EXCEL</h4>
+            <p class="mt-1.5 text-xs sm:text-sm text-slate-600">
+              Building clean KPI dashboards and visual reports using MS Excel, Power BI, and Tableau.
+            </p>
+          </div>
+
+          <div class="light-card rounded-2xl p-5">
+            <div class="flex items-center justify-between mb-3">
+              <div class="w-9 h-9 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center">
+                <i data-lucide="megaphone" class="w-4 h-4"></i>
+              </div>
+              <span class="text-xs font-display font-bold text-slate-300">03</span>
+            </div>
+            <h4 class="text-sm font-display font-bold text-slate-900 uppercase">DIGITAL MARKETING BASICS</h4>
+            <p class="mt-1.5 text-xs sm:text-sm text-slate-600">
+              Social media campaigns, content planning, and audience outreach from internship experience.
+            </p>
+          </div>
+
+          <div class="light-card rounded-2xl p-5">
+            <div class="flex items-center justify-between mb-3">
+              <div class="w-9 h-9 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center">
+                <i data-lucide="target" class="w-4 h-4"></i>
+              </div>
+              <span class="text-xs font-display font-bold text-slate-300">04</span>
+            </div>
+            <h4 class="text-sm font-display font-bold text-slate-900 uppercase">BRAND & CASE RESEARCH</h4>
+            <p class="mt-1.5 text-xs sm:text-sm text-slate-600">
+              Structured market research, competitor comparison, and business case presentations.
+            </p>
+          </div>
+
+          <div class="light-card rounded-2xl p-5">
+            <div class="flex items-center justify-between mb-3">
+              <div class="w-9 h-9 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center">
+                <i data-lucide="flag" class="w-4 h-4"></i>
+              </div>
+              <span class="text-xs font-display font-bold text-slate-300">05</span>
+            </div>
+            <h4 class="text-sm font-display font-bold text-slate-900 uppercase">TEAMWORK & LEADERSHIP</h4>
+            <p class="mt-1.5 text-xs sm:text-sm text-slate-600">
+              Organizing student teams and events as College NSS Secretary and +2 School Leader.
+            </p>
+          </div>
+
+          <div class="light-card rounded-2xl p-5">
+            <div class="flex items-center justify-between mb-3">
+              <div class="w-9 h-9 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center">
+                <i data-lucide="zap" class="w-4 h-4"></i>
+              </div>
+              <span class="text-xs font-display font-bold text-slate-300">06</span>
+            </div>
+            <h4 class="text-sm font-display font-bold text-slate-900 uppercase">QUICK & RELIABLE LEARNER</h4>
+            <p class="mt-1.5 text-xs sm:text-sm text-slate-600">
+              Consistent academic discipline and eagerness to learn new analytical and business tools.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 3: INTERACTIVE CAREER PATHWAY — MY JOURNEY (DEEP NAVY) ==================== -->
+  <section id="journey" class="bg-navy-900 text-white py-16 md:py-24 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-navy-800 border border-blue-500/30 text-blue-400 text-[11px] font-bold uppercase tracking-widest">
+          <i data-lucide="git-commit-horizontal" class="w-3.5 h-3.5"></i> INTERACTIVE CAREER PATHWAY
+        </span>
+        <h2 class="mt-3 text-3xl sm:text-4xl font-display font-extrabold text-white tracking-tight">
+          MY JOURNEY
+        </h2>
+        <p class="mt-2 text-sm text-slate-400">
+          Every experience added a new layer to my academic and leadership progression. Click any milestone below.
+        </p>
+      </div>
+
+      <!-- Interactive Horizontal Timeline Nodes -->
+      <div class="mt-12 relative">
+        <div class="hidden md:block absolute top-6 left-8 right-8 h-0.5 bg-slate-800"></div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-4 relative z-10" id="timeline-nodes">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+
+      <!-- Active Milestone Detail Card -->
+      <div class="mt-10 dark-card rounded-3xl p-6 sm:p-8 lg:p-10 shadow-2xl" id="journey-detail-card">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 4: COMPLETE EXPERIENCE & LEADERSHIP (CRISP WHITE — ALL EXPANDED & DETAILED) ==================== -->
+  <section id="experience" class="bg-white text-slate-900 py-16 md:py-24 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-blue-50 text-blue-600 text-[11px] font-bold uppercase tracking-widest">
+          <i data-lucide="building-2" class="w-3.5 h-3.5"></i> INTERNSHIP, GOVERNANCE & COMPETITIONS
+        </span>
+        <h2 class="mt-3 text-3xl sm:text-4xl font-display font-extrabold text-slate-900 tracking-tight">
+          EXPERIENCE & LEADERSHIP
+        </h2>
+        <p class="mt-2 text-sm text-slate-500">
+          Complete record of corporate internship exposure, elected student leadership, community service, and case competitions.
+        </p>
+      </div>
+
+      <div class="mt-12 space-y-6">
+        
+        <!-- 01: Corporate Internship — Networkz Systems -->
+        <div class="light-card rounded-3xl overflow-hidden">
+          <div class="p-6 sm:p-7 bg-slate-50/60 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-start sm:items-center gap-4">
+              <div class="w-12 h-12 rounded-2xl bg-navy-900 text-white font-display font-extrabold text-base flex items-center justify-center shrink-0">
+                01
+              </div>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="text-lg sm:text-xl font-display font-extrabold text-slate-900 uppercase">NETWORKZ SYSTEMS, KOZHIKODE</h3>
+                  <span class="px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-700 text-xs font-bold">Corporate Internship</span>
+                </div>
+                <p class="text-sm font-semibold text-blue-600 mt-0.5">Digital Marketing Intern • August 2023 – December 2023 (5 Months)</p>
+              </div>
+            </div>
+            <button onclick="openCertModal('networkz-intern')" class="self-start sm:self-center inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-navy-900 hover:bg-blue-600 text-white text-xs font-bold transition-colors shrink-0">
+              <i data-lucide="badge-check" class="w-4 h-4 text-blue-400"></i>
+              <span>VERIFY CERTIFICATE</span>
+            </button>
+          </div>
+
+          <div class="p-6 sm:p-8">
+            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+              Completed a structured 5-month industry internship during the 2023–2024 academic year, gaining practical exposure to digital brand communication, campaign scheduling, and audience engagement analytics.
+            </p>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+              <div class="lg:col-span-6 space-y-3">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 block">CORE RESPONSIBILITIES & DELIVERABLES</span>
+                <ul class="space-y-2.5 text-sm text-slate-700">
+                  <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2 shrink-0"></span>Planned and scheduled multi-platform social media campaigns to improve brand visibility and reach.</li>
+                  <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2 shrink-0"></span>Applied foundational SEO techniques, keyword optimization, and audience segmentation strategies.</li>
+                  <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2 shrink-0"></span>Monitored post engagement metrics and compiled weekly performance insights for team reviews.</li>
+                  <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2 shrink-0"></span>Collaborated with marketing trainers on client-focused promotional creatives and outreach funnels.</li>
+                </ul>
+              </div>
+              <div class="lg:col-span-6 space-y-3">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 block">KEY LEARNINGS & OUTCOMES</span>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                  <h4 class="text-xs font-bold text-slate-900">Campaign Funnel Execution</h4>
+                  <p class="text-xs text-slate-600 mt-1">Translated brand positioning objectives into structured digital touchpoints across social and search channels.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                  <h4 class="text-xs font-bold text-slate-900">Metric-Driven Marketing Decisions</h4>
+                  <p class="text-xs text-slate-600 mt-1">Learned how click-through and engagement indicators guide content iteration and audience targeting.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 02: College NSS Secretary (Graduation Leadership) -->
+        <div class="light-card rounded-3xl overflow-hidden">
+          <div class="p-6 sm:p-7 bg-slate-50/60 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-start sm:items-center gap-4">
+              <div class="w-12 h-12 rounded-2xl bg-navy-900 text-white font-display font-extrabold text-base flex items-center justify-center shrink-0">
+                02
+              </div>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="text-lg sm:text-xl font-display font-extrabold text-slate-900 uppercase">NSS SECRETARY — PROVIDENCE WOMEN'S COLLEGE</h3>
+                  <span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">Graduation Leadership</span>
+                </div>
+                <p class="text-sm font-semibold text-blue-600 mt-0.5">National Service Scheme Unit Secretary • Kozhikode (Undergraduate Tenure)</p>
+              </div>
+            </div>
+            <span class="self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold shrink-0">
+              University of Calicut NSS Unit
+            </span>
+          </div>
+
+          <div class="p-6 sm:p-8">
+            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+              Elected as NSS Secretary during graduation, spearheading volunteer mobilization, inter-institutional social outreach, and state-level residential leadership camps across Kerala.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between">
+                <div>
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-blue-600">Sept 1, 2023 – Feb 29, 2024</span>
+                  <h4 class="text-sm font-bold text-slate-900 mt-1">Project Disha (Tata Elxsi & NSS)</h4>
+                  <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                    Coordinated social work volunteering for the Integrated Educational Support Programme in collaboration with <strong>Insight for Innovation</strong>, <strong>NSS Kerala State Cell</strong>, and <strong>Tata Elxsi</strong>.
+                  </p>
+                </div>
+                <button onclick="openCertModal('project-disha')" class="mt-3 text-left text-xs font-bold text-blue-600 hover:underline">
+                  View Verified Certificate →
+                </button>
+              </div>
+
+              <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between">
+                <div>
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-blue-600">Oct 9–13, 2024</span>
+                  <h4 class="text-sm font-bold text-slate-900 mt-1">SAMRAKSHA '24 State Leadership Camp</h4>
+                  <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                    Represented the college in the 5-day residential State Level Leadership Camp on Futuristic Emergency Preparedness organized by <strong>Govt. of Kerala</strong> & <strong>University of Calicut</strong>.
+                  </p>
+                </div>
+                <button onclick="openCertModal('samraksha')" class="mt-3 text-left text-xs font-bold text-blue-600 hover:underline">
+                  View Verified Certificate →
+                </button>
+              </div>
+
+              <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between">
+                <div>
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-blue-600">Feb 9–11, 2024</span>
+                  <h4 class="text-sm font-bold text-slate-900 mt-1">Residential Nature Conservation Camp</h4>
+                  <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                    Participated in and helped coordinate a 3-day residential environmental conservation and community cleanliness camp for NSS volunteers at MES College, Chathamangalam.
+                  </p>
+                </div>
+                <button onclick="openCertModal('nss-nature')" class="mt-3 text-left text-xs font-bold text-blue-600 hover:underline">
+                  View Verified Certificate →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 03: +2 School Leader -->
+        <div class="light-card rounded-3xl overflow-hidden">
+          <div class="p-6 sm:p-7 bg-slate-50/60 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-start sm:items-center gap-4">
+              <div class="w-12 h-12 rounded-2xl bg-navy-900 text-white font-display font-extrabold text-base flex items-center justify-center shrink-0">
+                03
+              </div>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="text-lg sm:text-xl font-display font-extrabold text-slate-900 uppercase">SCHOOL LEADER — HIGHER SECONDARY (+2)</h3>
+                  <span class="px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-800 text-xs font-bold">Student Governance</span>
+                </div>
+                <p class="text-sm font-semibold text-blue-600 mt-0.5">Elected Student Council Leader • Higher Secondary Education (+2)</p>
+              </div>
+            </div>
+            <span class="self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-indigo-50 border border-indigo-200 text-indigo-700 text-xs font-bold shrink-0">
+              Elected Representative
+            </span>
+          </div>
+
+          <div class="p-6 sm:p-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-blue-600">Student Representation</h4>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1.5">Acted as the primary liaison between the student body and faculty administration during +2 studies.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-blue-600">Event & Assembly Leadership</h4>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1.5">Led daily school assemblies, annual cultural fests, and inter-house academic competitions.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-blue-600">Team Coordination</h4>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1.5">Managed student prefect committees and built early accountability and public speaking confidence.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 04: Management & Case Study Competitions -->
+        <div class="light-card rounded-3xl overflow-hidden">
+          <div class="p-6 sm:p-7 bg-slate-50/60 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-start sm:items-center gap-4">
+              <div class="w-12 h-12 rounded-2xl bg-navy-900 text-white font-display font-extrabold text-base flex items-center justify-center shrink-0">
+                04
+              </div>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="text-lg sm:text-xl font-display font-extrabold text-slate-900 uppercase">CASE STUDY & MANAGEMENT COMPETITIONS</h3>
+                  <span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 text-xs font-bold">Competitive Exposure</span>
+                </div>
+                <p class="text-sm font-semibold text-blue-600 mt-0.5">BSmart Naturals • Case Craft • XPLORE '26 • All Kerala Best Manager</p>
+              </div>
+            </div>
+            <span class="self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-xs font-bold shrink-0">
+              4 Business Challenges
+            </span>
+          </div>
+
+          <div class="p-6 sm:p-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                <span class="text-[10px] font-bold uppercase text-blue-600">BSmart Platform</span>
+                <h4 class="text-sm font-bold text-slate-900 mt-1">Naturals Case Study</h4>
+                <p class="text-xs text-slate-600 mt-1">Submitted a structured retail expansion and customer retention strategy case on the BSmart platform.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                <span class="text-[10px] font-bold uppercase text-blue-600">Strategy Challenge</span>
+                <h4 class="text-sm font-bold text-slate-900 mt-1">Case Craft Competition</h4>
+                <p class="text-xs text-slate-600 mt-1">Analyzed real-world business bottlenecks, financial trade-offs, and actionable commercial solutions.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                <span class="text-[10px] font-bold uppercase text-blue-600">Feb 11, 2026 • Devagiri</span>
+                <h4 class="text-sm font-bold text-slate-900 mt-1">XPLORE '26 — HR Game</h4>
+                <p class="text-xs text-slate-600 mt-1">Competed in organizational decision-making rounds at St. Joseph's College (Autonomous), Devagiri.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                <span class="text-[10px] font-bold uppercase text-blue-600">2025–26 • GIIMS</span>
+                <h4 class="text-sm font-bold text-slate-900 mt-1">All Kerala Best Manager S11</h4>
+                <p class="text-xs text-slate-600 mt-1">Participated in preliminary managerial aptitude rounds organized by Global Institute of Integral Management Studies.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 5: PRACTICAL CASE STUDIES — PROJECT LAB (DEEP NAVY) ==================== -->
+  <section id="projects" class="bg-navy-900 text-white py-16 md:py-24 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-navy-800 border border-blue-500/30 text-blue-400 text-[11px] font-bold uppercase tracking-widest">
+          <i data-lucide="flask-conical" class="w-3.5 h-3.5"></i> PRACTICAL CASE STUDIES & ANALYTICS
+        </span>
+        <h2 class="mt-3 text-3xl sm:text-4xl font-display font-extrabold text-white tracking-tight">
+          PROJECT LAB
+        </h2>
+        <p class="mt-2 text-sm text-slate-400">
+          Academic and applied projects combining BI dashboards, brand positioning, and corporate case analysis.
+        </p>
+      </div>
+
+      <!-- Featured Project Card: PEOPLE CONNECT -->
+      <div class="mt-12 dark-card rounded-3xl p-6 sm:p-8 lg:p-10 shadow-2xl">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-widest text-blue-400">FEATURED ANALYTICS & BI SYSTEM</span>
+            <h3 class="mt-1 text-2xl sm:text-3xl font-display font-extrabold text-white">
+              PEOPLE CONNECT — ENTERPRISE ANALYTICS DASHBOARD
+            </h3>
+            <p class="text-xs sm:text-sm text-blue-400 font-medium mt-1">
+              Applied Business Analytics Project • Interactive KPI, Payroll & Operations Visualization
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full bg-navy-950 border border-slate-700 text-xs font-semibold text-slate-300">HTML / CSS / JS</span>
+            <span class="px-3 py-1 rounded-full bg-navy-950 border border-slate-700 text-xs font-semibold text-slate-300">Power BI Schema</span>
+            <span class="px-3 py-1 rounded-full bg-navy-950 border border-slate-700 text-xs font-semibold text-slate-300">Excel Data Model</span>
+          </div>
+        </div>
+
+        <!-- 3 Highlight Metric Boxes -->
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="rounded-2xl bg-navy-950/90 border border-slate-800 p-5 text-center">
+            <div class="text-3xl sm:text-4xl font-display font-extrabold text-white">5+</div>
+            <div class="text-xs font-bold uppercase tracking-wider text-blue-400 mt-1">CORE MODULES UNIFIED</div>
+            <p class="text-[11px] text-slate-400 mt-0.5">Payroll, Attendance, Recruitment & KPIs</p>
+          </div>
+          <div class="rounded-2xl bg-navy-950/90 border border-slate-800 p-5 text-center">
+            <div class="text-3xl sm:text-4xl font-display font-extrabold text-white">100%</div>
+            <div class="text-xs font-bold uppercase tracking-wider text-blue-400 mt-1">INTERACTIVE FILTERING</div>
+            <p class="text-[11px] text-slate-400 mt-0.5">Real-time department & cohort drilldowns</p>
+          </div>
+          <div class="rounded-2xl bg-navy-950/90 border border-slate-800 p-5 text-center">
+            <div class="text-3xl sm:text-4xl font-display font-extrabold text-white">~45%</div>
+            <div class="text-xs font-bold uppercase tracking-wider text-blue-400 mt-1">REPORTING CLARITY</div>
+            <p class="text-[11px] text-slate-400 mt-0.5">Consolidated single-screen KPI view</p>
+          </div>
+        </div>
+
+        <!-- 5-Stage Execution Pipeline -->
+        <div class="mt-8">
+          <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400 block mb-3">5-STAGE EXECUTION PIPELINE</span>
+          <div class="grid grid-cols-1 sm:grid-cols-5 gap-3">
+            <div class="rounded-xl bg-navy-950/80 border border-slate-800 p-3.5">
+              <span class="text-[10px] font-bold text-blue-400">#01</span>
+              <h4 class="text-xs font-bold text-white mt-0.5">WORKFLOW AUDIT</h4>
+              <p class="text-[11px] text-slate-400 mt-1">Mapped core organizational payroll & operational KPIs.</p>
+            </div>
+            <div class="rounded-xl bg-navy-950/80 border border-slate-800 p-3.5">
+              <span class="text-[10px] font-bold text-blue-400">#02</span>
+              <h4 class="text-xs font-bold text-white mt-0.5">KPI ARCHITECTURE</h4>
+              <p class="text-[11px] text-slate-400 mt-1">Structured cost-center, attendance & funnel indicators.</p>
+            </div>
+            <div class="rounded-xl bg-navy-950/80 border border-slate-800 p-3.5">
+              <span class="text-[10px] font-bold text-blue-400">#03</span>
+              <h4 class="text-xs font-bold text-white mt-0.5">DATA MODELING</h4>
+              <p class="text-[11px] text-slate-400 mt-1">Cleaned multi-department datasets for instant filtering.</p>
+            </div>
+            <div class="rounded-xl bg-navy-950/80 border border-slate-800 p-3.5">
+              <span class="text-[10px] font-bold text-blue-400">#04</span>
+              <h4 class="text-xs font-bold text-white mt-0.5">DASHBOARD BUILD</h4>
+              <p class="text-[11px] text-slate-400 mt-1">Engineered responsive single-screen executive interface.</p>
+            </div>
+            <div class="rounded-xl bg-navy-950/80 border border-slate-800 p-3.5">
+              <span class="text-[10px] font-bold text-blue-400">#05</span>
+              <h4 class="text-xs font-bold text-white mt-0.5">VALIDATION</h4>
+              <p class="text-[11px] text-slate-400 mt-1">Verified cross-module calculations & reporting clarity.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Overview & Action Button -->
+        <div class="mt-8 pt-6 border-t border-slate-800 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div class="max-w-3xl">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-blue-400 block mb-1">PROJECT OVERVIEW</span>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Designed to replace fragmented spreadsheet tracking, PEOPLE CONNECT consolidates payroll summaries, headcount analytics, attendance velocity, and recruitment pipelines into one interactive executive dashboard.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2.5 shrink-0">
+            <button onclick="openProjectModal('people-connect')" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold uppercase tracking-wider shadow-lg shadow-blue-600/25 transition-all">
+              <span>EXPLORE CASE STUDY</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Secondary Case Study & Project Cards -->
+      <div class="mt-6 grid grid-cols-1 lg:grid-cols-3 gap-6">
+        
+        <!-- Card 1: BRANDSELL -->
+        <div class="dark-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-blue-600/20 text-blue-400 text-[10px] font-bold uppercase tracking-wider">MARKETING & BRAND STRATEGY</span>
+              <span class="text-xs text-slate-400">2025–2026</span>
+            </div>
+            <h3 class="text-xl font-display font-extrabold text-white uppercase">
+              BRANDSELL — COMMERCIAL POSITIONING
+            </h3>
+            <p class="text-xs text-blue-400 font-medium mt-1">Academic Project • Go-To-Market & Consumer Segmentation</p>
+            <p class="mt-3 text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Developed a structured brand positioning and commercial growth plan analyzing consumer purchase triggers, pricing tiers, and retail channel differentiation.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-lg bg-navy-950 border border-slate-800 text-[11px] text-slate-300">BRAND EQUITY</span>
+              <span class="px-2.5 py-1 rounded-lg bg-navy-950 border border-slate-800 text-[11px] text-slate-300">SEGMENTATION</span>
+              <span class="px-2.5 py-1 rounded-lg bg-navy-950 border border-slate-800 text-[11px] text-slate-300">PRICING STRATEGY</span>
+            </div>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+            <span class="text-xs text-slate-400">Project Summary</span>
+            <button onclick="openProjectModal('brandsell')" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold transition-colors">
+              View Breakdown
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 2: NATURALS BSmart Case Study -->
+        <div class="dark-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-blue-600/20 text-blue-400 text-[10px] font-bold uppercase tracking-wider">BSMART CORPORATE CASE</span>
+              <span class="text-xs text-slate-400">2026</span>
+            </div>
+            <h3 class="text-xl font-display font-extrabold text-white uppercase">
+              NATURALS — RETAIL GROWTH & RETENTION
+            </h3>
+            <p class="text-xs text-blue-400 font-medium mt-1">BSmart Case Study Submission • Service & Franchise Strategy</p>
+            <p class="mt-3 text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Analyzed franchise scalability, customer retention levers, and tier-2 market expansion opportunities for Naturals on the BSmart platform.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-lg bg-navy-950 border border-slate-800 text-[11px] text-slate-300">UNIT ECONOMICS</span>
+              <span class="px-2.5 py-1 rounded-lg bg-navy-950 border border-slate-800 text-[11px] text-slate-300">RETENTION</span>
+              <span class="px-2.5 py-1 rounded-lg bg-navy-950 border border-slate-800 text-[11px] text-slate-300">BSMART CASE</span>
+            </div>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+            <span class="text-xs text-slate-400">Case Summary</span>
+            <button onclick="openProjectModal('naturals')" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold transition-colors">
+              View Breakdown
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 3: Case Craft -->
+        <div class="dark-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-blue-600/20 text-blue-400 text-[10px] font-bold uppercase tracking-wider">STRATEGIC PROBLEM SOLVING</span>
+              <span class="text-xs text-slate-400">2026</span>
+            </div>
+            <h3 class="text-xl font-display font-extrabold text-white uppercase">
+              CASE CRAFT — STRATEGY CHALLENGE
+            </h3>
+            <p class="text-xs text-blue-400 font-medium mt-1">Case Craft Competition • Financial & Operational Diagnostics</p>
+            <p class="mt-3 text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Evaluated organizational bottlenecks using structured issue trees, margin trade-off comparisons, and executive presentation recommendations.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-lg bg-navy-950 border border-slate-800 text-[11px] text-slate-300">ISSUE TREES</span>
+              <span class="px-2.5 py-1 rounded-lg bg-navy-950 border border-slate-800 text-[11px] text-slate-300">MARGIN ANALYSIS</span>
+              <span class="px-2.5 py-1 rounded-lg bg-navy-950 border border-slate-800 text-[11px] text-slate-300">CASE PITCH</span>
+            </div>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+            <span class="text-xs text-slate-400">Case Summary</span>
+            <button onclick="openProjectModal('case-craft')" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold transition-colors">
+              View Breakdown
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 6: INTERACTIVE SKILLS UNIVERSE & SECTION 7: EDUCATION (CRISP WHITE) ==================== -->
+  <section id="skills" class="bg-white text-slate-900 py-16 md:py-24 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- SKILLS UNIVERSE HEADER -->
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-blue-50 text-blue-600 text-[11px] font-bold uppercase tracking-widest">
+          <i data-lucide="cpu" class="w-3.5 h-3.5"></i> CAPABILITIES & TOOLSET
+        </span>
+        <h2 class="mt-3 text-3xl sm:text-4xl font-display font-extrabold text-slate-900 tracking-tight">
+          SKILLS UNIVERSE
+        </h2>
+        <p class="mt-2 text-sm text-slate-500">
+          Filter by domain or click any skill card below to inspect where it was applied.
+        </p>
+
+        <!-- Interactive Category Filter Tabs -->
+        <div class="mt-6 inline-flex flex-wrap justify-center gap-2 p-1.5 rounded-2xl bg-slate-100 border border-slate-200" id="skill-tabs">
+          <button type="button" data-cat="all" class="skill-tab px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-blue-600 text-white shadow-sm transition-all">
+            ALL SKILLS (12)
+          </button>
+          <button type="button" data-cat="finance" class="skill-tab px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider text-slate-600 hover:text-slate-900 transition-all">
+            FINANCE & BI TOOLS (5)
+          </button>
+          <button type="button" data-cat="marketing" class="skill-tab px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider text-slate-600 hover:text-slate-900 transition-all">
+            MARKETING & STRATEGY (4)
+          </button>
+          <button type="button" data-cat="leadership" class="skill-tab px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider text-slate-600 hover:text-slate-900 transition-all">
+            LEADERSHIP & CORE (3)
+          </button>
+        </div>
+      </div>
+
+      <!-- 4-Column Interactive Skill Cards Grid -->
+      <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="skills-universe-grid">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <!-- Live Interactive Skill Evidence Drawer (Updates on Skill Click!) -->
+      <div id="skill-evidence-panel" class="mt-6 rounded-2xl bg-navy-900 text-white p-6 sm:p-7 border border-slate-800 shadow-xl transition-all">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <!-- EDUCATION SUB-SECTION -->
+      <div id="education" class="mt-24 pt-16 border-t border-slate-200">
+        <div class="text-center max-w-2xl mx-auto">
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-blue-50 text-blue-600 text-[11px] font-bold uppercase tracking-widest">
+            <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i> ACADEMIC FOUNDATION
+          </span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-display font-extrabold text-slate-900 tracking-tight">
+            EDUCATION
+          </h2>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- MBA -->
+          <div class="light-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full bg-blue-600 text-white text-xs font-extrabold">MBA</span>
+                <span class="text-xs font-semibold text-blue-600">Currently Pursuing</span>
+              </div>
+              <h3 class="text-xl font-display font-bold text-slate-900">Master of Business Administration</h3>
+              <p class="text-xs font-semibold text-blue-600 mt-1">Finance & Marketing</p>
+              <p class="text-xs text-slate-500 mt-1 flex items-center gap-1">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Lovely Professional University, Phagwara, Punjab
+              </p>
+              <p class="text-xs text-slate-500 mt-0.5">2026 – 2028</p>
+              <p class="mt-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Engaging in coursework across corporate finance, financial statement modeling, strategic brand management, and business analytics.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs text-slate-500">Academic Status:</span>
+              <span class="px-3 py-1 rounded-lg bg-slate-100 text-xs font-bold text-slate-800">In Progress</span>
+            </div>
+          </div>
+
+          <!-- B.Com -->
+          <div class="light-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full bg-blue-600 text-white text-xs font-extrabold">B.COM</span>
+                <span class="text-xs font-semibold text-emerald-600">Completed with Distinction</span>
+              </div>
+              <h3 class="text-xl font-display font-bold text-slate-900">Bachelor of Commerce (Finance)</h3>
+              <p class="text-xs font-semibold text-blue-600 mt-1">Finance Specialization • Calicut University</p>
+              <p class="text-xs text-slate-500 mt-1 flex items-center gap-1">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Providence Women's College (Autonomous), Kozhikode
+              </p>
+              <p class="text-xs text-slate-500 mt-0.5">2022 – 2025</p>
+              <p class="mt-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Built a solid foundation in corporate accounting, financial management, banking & insurance, and commercial taxation.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs text-slate-500">Academic Score:</span>
+              <span class="px-3 py-1 rounded-lg bg-blue-50 border border-blue-200 text-xs font-extrabold text-blue-700">8.2 CGPA</span>
+            </div>
+          </div>
+
+          <!-- DCA -->
+          <div class="light-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full bg-blue-600 text-white text-xs font-extrabold">DIPLOMA</span>
+                <span class="text-xs font-semibold text-emerald-600">First Class / Grade A</span>
+              </div>
+              <h3 class="text-xl font-display font-bold text-slate-900">Diploma in Computer Application (DCA)</h3>
+              <p class="text-xs font-semibold text-blue-600 mt-1">SCOLE-Kerala • Govt. of Kerala</p>
+              <p class="text-xs text-slate-500 mt-1 flex items-center gap-1">
+                <i data-lucide="file-badge" class="w-3.5 h-3.5"></i> Reg. No: 81916 • Dept. of General Education
+              </p>
+              <p class="text-xs text-slate-500 mt-0.5">August / October 2023</p>
+              <p class="mt-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Certified technical proficiency in spreadsheet data processing, office automation, database concepts, and applied IT tools.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs text-slate-500">Academic Grade:</span>
+              <span class="px-3 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-xs font-extrabold text-emerald-700">Grade A</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 8: CURATED CERTIFICATIONS & ADDITIONAL CREDENTIALS (DEEP NAVY) ==================== -->
+  <section id="certifications" class="bg-navy-900 text-white py-16 md:py-24 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-navy-800 border border-blue-500/30 text-blue-400 text-[11px] font-bold uppercase tracking-widest">
+          <i data-lucide="badge-check" class="w-3.5 h-3.5"></i> VERIFIED CREDENTIALS & TRAINING
+        </span>
+        <h2 class="mt-3 text-3xl sm:text-4xl font-display font-extrabold text-white tracking-tight">
+          FEATURED CERTIFICATIONS
+        </h2>
+        <p class="mt-2 text-sm text-slate-400">
+          Highlighted corporate finance, analytics, and technical credentials with verifiable registration IDs.
+        </p>
+      </div>
+
+      <!-- Top 6 Featured Certifications Grid -->
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="featured-certs-grid">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <!-- Additional Verified Workshops & Community Credentials Summary Box -->
+      <div class="mt-10 dark-card rounded-3xl p-6 sm:p-8 border border-slate-800">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-5 border-b border-slate-800">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-blue-400 block">ADDITIONAL VERIFIED CREDENTIALS</span>
+            <h3 class="text-lg font-display font-bold text-white mt-0.5">Workshops, Simulations & Social Leadership Certificates</h3>
+          </div>
+          <span class="text-xs text-slate-400">Click any badge to inspect certificate details</span>
+        </div>
+
+        <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+          <button onclick="openCertModal('nptel-ai')" class="text-left p-4 rounded-2xl bg-navy-950/90 hover:bg-slate-800/80 border border-slate-800 hover:border-blue-500/40 transition-all">
+            <span class="text-[10px] font-bold uppercase text-blue-400 block">NPTEL / SWAYAM</span>
+            <span class="text-xs font-bold text-white mt-1 block">AI in Marketing</span>
+            <span class="text-[11px] text-slate-400 mt-0.5 block">Predictive Consumer Analytics</span>
+          </button>
+
+          <button onclick="openCertModal('yenepoya')" class="text-left p-4 rounded-2xl bg-navy-950/90 hover:bg-slate-800/80 border border-slate-800 hover:border-blue-500/40 transition-all">
+            <span class="text-[10px] font-bold uppercase text-blue-400 block">YENEPOYA UNIVERSITY • JAN 2026</span>
+            <span class="text-xs font-bold text-white mt-1 block">NEP 2020 & Career Guidance</span>
+            <span class="text-[11px] text-slate-400 mt-0.5 block">Academic Outreach Programme</span>
+          </button>
+
+          <button onclick="openCertModal('project-disha')" class="text-left p-4 rounded-2xl bg-navy-950/90 hover:bg-slate-800/80 border border-slate-800 hover:border-blue-500/40 transition-all">
+            <span class="text-[10px] font-bold uppercase text-emerald-400 block">TATA ELXSI & NSS KERALA</span>
+            <span class="text-xs font-bold text-white mt-1 block">Project Disha Volunteering</span>
+            <span class="text-[11px] text-slate-400 mt-0.5 block">Sept 2023 – Feb 2024</span>
+          </button>
+
+          <button onclick="openCertModal('samraksha')" class="text-left p-4 rounded-2xl bg-navy-950/90 hover:bg-slate-800/80 border border-slate-800 hover:border-blue-500/40 transition-all">
+            <span class="text-[10px] font-bold uppercase text-emerald-400 block">GOVT. OF KERALA • OCT 2024</span>
+            <span class="text-xs font-bold text-white mt-1 block">SAMRAKSHA '24 State Camp</span>
+            <span class="text-[11px] text-slate-400 mt-0.5 block">5-Day Leadership Camp</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 9: ENHANCED PROFILES & CONTACT HUB (CRISP WHITE + NAVY FOOTER) ==================== -->
+  <section id="contact" class="bg-slate-50 text-slate-900 pt-16 md:pt-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-blue-50 text-blue-600 text-[11px] font-bold uppercase tracking-widest">
+          <i data-lucide="send" class="w-3.5 h-3.5"></i> LET'S CONNECT & COLLABORATE
+        </span>
+        <h2 class="mt-3 text-3xl sm:text-4xl font-display font-extrabold text-slate-900 tracking-tight">
+          PROFILES & DIRECT CONTACT
+        </h2>
+        <p class="mt-2 text-sm text-slate-500">
+          Open to Finance, Marketing, and Business Analytics internships, corporate projects, and campus recruitment opportunities.
+        </p>
+      </div>
+
+      <!-- 3 Active Digital Profile Cards (LinkedIn, BSmart, Live BI Dashboard) -->
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="light-card rounded-3xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-11 h-11 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center">
+                <i data-lucide="linkedin" class="w-5 h-5"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-[10px] font-bold uppercase">VERIFIED PROFILE</span>
+            </div>
+            <h3 class="text-lg font-display font-bold text-slate-900">LinkedIn Profile</h3>
+            <p class="text-xs sm:text-sm text-slate-500 mt-1.5 leading-relaxed">
+              View CFI & LinkedIn Learning certifications, academic updates, and professional recommendations.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center gap-2">
+            <a id="card-linkedin" href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-4 rounded-xl bg-navy-900 hover:bg-blue-600 text-white text-xs font-bold text-center transition-colors">
+              OPEN LINKEDIN
+            </a>
+            <button onclick="copyUrl('card-linkedin', 'LinkedIn')" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600" title="Copy URL">
+              <i data-lucide="copy" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="light-card rounded-3xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-11 h-11 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+                <i data-lucide="briefcase" class="w-5 h-5"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 text-[10px] font-bold uppercase">CASE PORTFOLIO</span>
+            </div>
+            <h3 class="text-lg font-display font-bold text-slate-900">BSmart Case Submissions</h3>
+            <p class="text-xs sm:text-sm text-slate-500 mt-1.5 leading-relaxed">
+              Corporate strategy case submissions including the Naturals retail growth and retention study.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center gap-2">
+            <a id="card-bsmart" href="https://bsmart.in" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-4 rounded-xl bg-navy-900 hover:bg-blue-600 text-white text-xs font-bold text-center transition-colors">
+              OPEN BSMART
+            </a>
+            <button onclick="copyUrl('card-bsmart', 'BSmart')" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600" title="Copy URL">
+              <i data-lucide="copy" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="light-card rounded-3xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-11 h-11 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center">
+                <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-[10px] font-bold uppercase">INTERACTIVE BI</span>
+            </div>
+            <h3 class="text-lg font-display font-bold text-slate-900">PEOPLE CONNECT App</h3>
+            <p class="text-xs sm:text-sm text-slate-500 mt-1.5 leading-relaxed">
+              Explore the interactive KPI, payroll, and organizational analytics dashboard project.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center gap-2">
+            <a id="card-dashboard" href="#projects" class="flex-1 py-2.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold text-center transition-colors">
+              VIEW PROJECT
+            </a>
+            <button onclick="openEditModal()" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600" title="Edit URLs">
+              <i data-lucide="pencil" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Executive Direct Contact & Recruiter Message Hub -->
+      <div class="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <!-- Left Direct Contact Info Panel -->
+        <div class="lg:col-span-5 rounded-3xl bg-navy-900 text-white p-6 sm:p-8 flex flex-col justify-between shadow-xl">
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-600/20 border border-blue-500/30 text-blue-400 text-[10px] font-bold uppercase tracking-widest">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> AVAILABLE FOR OPPORTUNITIES
+            </span>
+            <h3 class="mt-4 text-2xl font-display font-extrabold text-white">
+              Get in Touch Directly
+            </h3>
+            <p class="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Reach out via email or LinkedIn to discuss Finance & Marketing internships, analyst roles, or case collaborations.
+            </p>
+
+            <div class="mt-6 space-y-4">
+              <!-- Email Box with One-Click Copy -->
+              <div class="p-4 rounded-2xl bg-navy-950/90 border border-slate-800 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 min-w-0">
+                  <div class="w-10 h-10 rounded-xl bg-blue-600/20 text-blue-400 flex items-center justify-center shrink-0">
+                    <i data-lucide="mail" class="w-5 h-5"></i>
+                  </div>
+                  <div class="min-w-0">
+                    <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400 block">PRIMARY EMAIL</span>
+                    <span id="contact-email-text" class="text-sm font-display font-bold text-white truncate block">nayanamm36@gmail.com</span>
+                  </div>
+                </div>
+                <button onclick="copyEmailAddress()" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-blue-600 text-xs font-bold text-slate-200 hover:text-white transition-colors shrink-0">
+                  Copy
+                </button>
+              </div>
+
+              <!-- Location & Availability Box -->
+              <div class="p-4 rounded-2xl bg-navy-950/90 border border-slate-800 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-blue-600/20 text-blue-400 flex items-center justify-center shrink-0">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400 block">ACADEMIC BASE & HOMETOWN</span>
+                  <span class="text-xs sm:text-sm font-semibold text-white">LPU, Punjab • Kozhikode, Kerala</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-slate-800 grid grid-cols-2 gap-3">
+            <a id="mailto-btn" href="mailto:nayanamm36@gmail.com?subject=Portfolio%20Inquiry%20-%20Nayana%20M.M" class="py-3 px-4 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg shadow-blue-600/30 transition-all">
+              <i data-lucide="mail" class="w-4 h-4"></i> EMAIL NOW
+            </a>
+            <a id="footer-linkedin-btn" href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 border border-slate-700 transition-all">
+              <i data-lucide="linkedin" class="w-4 h-4 text-blue-400"></i> LINKEDIN
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Recruiter Inquiry Form -->
+        <form id="inquiry-form" class="lg:col-span-7 light-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between space-y-4">
+          <div>
+            <h3 class="text-lg font-display font-bold text-slate-900">Send a Direct Message</h3>
+            <p class="text-xs text-slate-500 mt-0.5">Fill out the details below to compose a direct inquiry to Nayana M.M.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5">YOUR NAME *</label>
+              <input id="inq-name" type="text" required placeholder="e.g., Recruiter / Hiring Manager" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 focus:outline-none focus:border-blue-600" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5">YOUR EMAIL *</label>
+              <input id="inq-email" type="email" required placeholder="name@company.com" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 focus:outline-none focus:border-blue-600" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5">OPPORTUNITY / SUBJECT</label>
+            <select id="inq-topic" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 focus:outline-none focus:border-blue-600">
+              <option value="Finance & Marketing Internship">Finance & Marketing Internship</option>
+              <option value="Management Trainee / Analyst Role">Management Trainee / Business Analyst Role</option>
+              <option value="Corporate Case Study / Project Collaboration">Corporate Case Study / Project Collaboration</option>
+              <option value="General Networking Inquiry">General Networking Inquiry</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5">YOUR MESSAGE *</label>
+            <textarea id="inq-msg" rows="3" required placeholder="Hello Nayana, I reviewed your portfolio and would like to connect regarding..." class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 focus:outline-none focus:border-blue-600"></textarea>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-center gap-3 pt-1">
+            <button type="submit" class="w-full sm:flex-1 py-3.5 px-6 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg shadow-blue-600/25 transition-all">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span>SEND INQUIRY MESSAGE</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Deep Navy Footer Bar -->
+    <footer class="bg-navy-900 text-slate-400 border-t border-slate-800 py-8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded-lg bg-blue-600 text-white font-display font-extrabold text-xs flex items-center justify-center">
+            NM
+          </div>
+          <div>
+            <span class="block text-xs font-display font-bold text-white uppercase">NAYANA M.M</span>
+            <span class="block text-[11px] text-slate-400">MBA Candidate | Finance & Marketing • nayanamm36@gmail.com</span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-5 text-xs font-medium">
+          <a href="#about" class="hover:text-white transition-colors">About</a>
+          <a href="#journey" class="hover:text-white transition-colors">Journey</a>
+          <a href="#experience" class="hover:text-white transition-colors">Experience</a>
+          <a href="#projects" class="hover:text-white transition-colors">Projects</a>
+          <a href="#skills" class="hover:text-white transition-colors">Skills</a>
+          <a href="#certifications" class="hover:text-white transition-colors">Certifications</a>
+        </div>
+
+        <a href="#home" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-navy-800 hover:bg-blue-600 text-white text-xs font-semibold border border-slate-700 transition-colors">
+          <span>Back to top</span>
+          <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 pt-5 border-t border-slate-800/70 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-500 gap-2">
+        <span>© 2026 Nayana M.M. All rights reserved.</span>
+        <span>Finance & Marketing Portfolio • Lovely Professional University</span>
+      </div>
+    </footer>
+  </section>
+
+  <!-- ==================== MODALS ==================== -->
+
+  <!-- 1. Universal Detail / Certificate / Case Study Modal -->
+  <div id="universal-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4">
+    <div class="bg-navy-900 border border-slate-700 rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto text-white">
+      <button onclick="closeUniversalModal()" class="absolute top-5 right-5 p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <span id="um-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-600/20 border border-blue-500/30 text-blue-400 text-[11px] font-bold uppercase tracking-wider mb-3"></span>
+      <h3 id="um-title" class="text-xl sm:text-2xl font-display font-extrabold text-white"></h3>
+      <p id="um-subtitle" class="text-xs sm:text-sm text-blue-400 font-medium mt-1"></p>
+      <div id="um-body" class="mt-5 space-y-4 text-sm text-slate-300 leading-relaxed"></div>
+      <div class="mt-6 pt-5 border-t border-slate-800 flex justify-end gap-3">
+        <button onclick="closeUniversalModal()" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold uppercase tracking-wider">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Edit Profile Links Modal -->
+  <div id="edit-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4">
+    <div class="bg-navy-900 border border-slate-700 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative text-white">
+      <button onclick="closeEditModal()" class="absolute top-5 right-5 p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <span class="text-[11px] font-bold uppercase tracking-widest text-blue-400">PORTFOLIO CUSTOMIZATION</span>
+      <h3 class="text-xl font-display font-bold text-white mt-1">Update Profile URLs & Email</h3>
+      <p class="text-xs text-slate-400 mt-1">Your links save automatically in your browser so you can preview or deploy anytime.</p>
+
+      <div class="mt-5 space-y-3">
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">LinkedIn Profile URL</label>
+          <input id="edit-linkedin" type="url" placeholder="https://www.linkedin.com/in/nayana-mm" class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-xs text-white" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">BSmart Profile / Case URL</label>
+          <input id="edit-bsmart" type="url" placeholder="https://bsmart.in/..." class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-xs text-white" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Live PEOPLE CONNECT Dashboard URL</label>
+          <input id="edit-dashboard" type="url" placeholder="https://people-connect.netlify.app" class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-xs text-white" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Email Address</label>
+          <input id="edit-email" type="email" value="nayanamm36@gmail.com" class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-xs text-white" />
+        </div>
+      </div>
+
+      <div class="mt-6 flex justify-end gap-3">
+        <button onclick="closeEditModal()" class="px-4 py-2 rounded-xl bg-slate-800 text-slate-300 text-xs font-semibold">Cancel</button>
+        <button onclick="saveProfileLinks()" class="px-5 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold">Save & Apply</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 px-4 py-3 rounded-xl bg-blue-600 text-white text-xs font-bold shadow-xl">
+    <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+    <span id="toast-text">Updated!</span>
+  </div>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    // Mobile Drawer Toggle
+    const mobileToggle = document.getElementById('mobile-menu-toggle');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    if (mobileToggle && mobileDrawer) {
+      mobileToggle.addEventListener('click', () => mobileDrawer.classList.toggle('hidden'));
+    }
+
+    // Graceful Image Fallback if me.jpeg is not yet placed in the same folder
+    function handleImageFallback(img) {
+      img.onerror = null;
+      const svgFallback = "data:image/svg+xml;utf8," + encodeURIComponent(`
+        <svg xmlns="http://www.w3.org/2000/svg" width="400" height="460" viewBox="0 0 400 460">
+          <defs>
+            <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1E293B"/>
+              <stop offset="100%" stop-color="#0B1120"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="460" fill="url(#bg)"/>
+          <circle cx="200" cy="155" r="56" fill="#2563EB" fill-opacity="0.22" stroke="#3B82F6" stroke-width="2"/>
+          <circle cx="200" cy="142" r="22" fill="#93C5FD"/>
+          <path d="M158 196 C158 172, 242 172, 242 196" fill="#93C5FD"/>
+          <text x="200" y="255" font-family="sans-serif" font-size="14" font-weight="bold" fill="#F8FAFC" text-anchor="middle">NAYANA M.M</text>
+          <text x="200" y="278" font-family="sans-serif" font-size="11" fill="#94A3B8" text-anchor="middle">Save me.jpeg in the same folder</text>
+          <text x="200" y="296" font-family="sans-serif" font-size="11" fill="#60A5FA" text-anchor="middle">or hover &amp; click Change Photo</text>
+        </svg>
+      `);
+      img.src = svgFallback;
+    }
+
+    // ==================== SECTION 3: INTERACTIVE TIMELINE DATA ====================
+    const journeyMilestones = [
+      {
+        year: '2021–2022',
+        shortTitle: '+2 School Leader',
+        category: 'SCHOOL LEADERSHIP',
+        title: 'School Leader — Higher Secondary (+2)',
+        org: 'Elected Student Council Head',
+        responsibility: 'Represented the student body in school governance, led morning assemblies, and coordinated inter-house cultural and academic programs.',
+        significance: 'Built early leadership confidence, public speaking fluency, and structured team coordination discipline.',
+        skills: ['Student Governance', 'Public Speaking', 'Event Coordination']
+      },
+      {
+        year: '2023',
+        shortTitle: 'DCA (Grade A)',
+        category: 'TECHNICAL DIPLOMA',
+        title: 'Diploma in Computer Application (DCA)',
+        org: 'SCOLE-Kerala • Govt. of Kerala (Reg. No: 81916)',
+        responsibility: 'Completed state-certified training in spreadsheet operations, database fundamentals, and office automation tools.',
+        significance: 'Graduated with Grade A, establishing practical computer and spreadsheet proficiency.',
+        skills: ['Spreadsheet Automation', 'Database Concepts', 'IT Proficiency']
+      },
+      {
+        year: 'Aug–Dec 2023',
+        shortTitle: 'Digital Mktg Intern',
+        category: 'CORPORATE INTERNSHIP',
+        title: 'Digital Marketing Intern',
+        org: 'Networkz Systems, Kozhikode',
+        responsibility: 'Assisted with multi-channel digital marketing campaigns, social media visibility planning, and audience outreach.',
+        significance: 'Gained hands-on exposure to digital marketing workflows and customer engagement.',
+        skills: ['Digital Campaigns', 'Social Media Outreach', 'Marketing Basics']
+      },
+      {
+        year: '2023–2024',
+        shortTitle: 'NSS Secretary',
+        category: 'COLLEGE LEADERSHIP',
+        title: 'NSS Secretary — Graduation Unit',
+        org: 'Providence Women\'s College • Calicut University',
+        responsibility: 'Led college volunteer operations, coordinated Project Disha (with Tata Elxsi & NSS Kerala), and participated in SAMRAKSHA \'24 State Camp.',
+        significance: 'Developed team coordination, event execution, and community service leadership during graduation.',
+        skills: ['Team Mobilization', 'Stakeholder Liaison', 'Social Impact']
+      },
+      {
+        year: '2022–2025',
+        shortTitle: 'B.Com (8.2 CGPA)',
+        category: 'UNDERGRADUATE DEGREE',
+        title: 'Bachelor of Commerce (B.Com) in Finance',
+        org: 'Providence Women\'s College (Autonomous), Kozhikode',
+        responsibility: 'Completed undergraduate studies in corporate accounting, financial management, banking & insurance, and commercial law.',
+        significance: 'Graduated with an 8.2 CGPA, building a strong undergraduate foundation in finance and commerce.',
+        skills: ['Corporate Accounting', 'Financial Management', 'BFSI Basics']
+      },
+      {
+        year: '2026',
+        shortTitle: 'BI & Case Studies',
+        category: 'APPLIED PROJECTS',
+        title: 'PEOPLE CONNECT, BRANDSELL & Corporate Cases',
+        org: 'BSmart Naturals • Case Craft • XPLORE \'26',
+        responsibility: 'Built the PEOPLE CONNECT analytics dashboard, worked on the BRANDSELL project, and participated in Naturals (BSmart) & Case Craft.',
+        significance: 'Applied dashboard visualization, brand research, and case analysis in practical academic projects.',
+        skills: ['Power BI & Excel', 'Brand Strategy', 'Case Analysis']
+      },
+      {
+        year: '2026–2028',
+        shortTitle: 'MBA Fin & Mktg',
+        category: 'POSTGRADUATE DEGREE',
+        title: 'MBA — Finance & Marketing',
+        org: 'Lovely Professional University (LPU), Punjab',
+        responsibility: 'Pursuing MBA specialization in Finance & Marketing alongside CFI Corporate Finance, Financial Modeling, and NPTEL AI in Marketing certifications.',
+        significance: 'Combining financial analysis with marketing strategy to prepare for corporate roles.',
+        skills: ['Financial Modeling', 'Marketing Strategy', 'Business Analytics']
+      }
+    ];
+
+    let activeMilestoneIndex = 6; // Highlight current MBA milestone by default
+
+    function renderJourney() {
+      const nodesContainer = document.getElementById('timeline-nodes');
+      const detailContainer = document.getElementById('journey-detail-card');
+      if (!nodesContainer || !detailContainer) return;
+
+      nodesContainer.innerHTML = journeyMilestones.map((m, idx) => {
+        const isActive = idx === activeMilestoneIndex;
+        return `
+          <button type="button" onclick="selectMilestone(${idx})" class="flex flex-col items-center text-center group focus:outline-none">
+            <div class="w-12 h-12 rounded-full flex items-center justify-center border-2 transition-all ${
+              isActive
+                ? 'bg-blue-600 border-blue-400 text-white shadow-lg shadow-blue-600/40 scale-110'
+                : 'bg-navy-950 border-slate-700 text-slate-400 group-hover:border-blue-500 group-hover:text-white'
+            }">
+              <span class="text-xs font-display font-extrabold">0${idx + 1}</span>
+            </div>
+            <span class="mt-2.5 text-[11px] font-bold ${isActive ? 'text-blue-400' : 'text-slate-400'}">${m.year}</span>
+            <span class="mt-0.5 text-xs font-semibold leading-tight ${isActive ? 'text-white' : 'text-slate-300 group-hover:text-white'}">${m.shortTitle}</span>
+          </button>
+        `;
+      }).join('');
+
+      const active = journeyMilestones[activeMilestoneIndex];
+      detailContainer.innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-5 lg:border-r lg:border-slate-800 lg:pr-8">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-600/20 text-blue-400 text-[10px] font-bold uppercase tracking-widest">
+              ${active.category}
+            </span>
+            <h3 class="mt-3 text-2xl sm:text-3xl font-display font-extrabold text-white leading-tight">
+              ${active.title}
+            </h3>
+            <p class="mt-2 text-xs sm:text-sm font-medium text-blue-400 flex items-center gap-1.5">
+              <i data-lucide="building" class="w-4 h-4"></i> ${active.org}
+            </p>
+            <div class="mt-6 flex items-center gap-3">
+              <button type="button" onclick="selectMilestone(${(activeMilestoneIndex - 1 + journeyMilestones.length) % journeyMilestones.length})" class="p-2.5 rounded-xl bg-navy-950 hover:bg-slate-800 border border-slate-800 text-slate-300 hover:text-white transition-colors" title="Previous Milestone">
+                <i data-lucide="chevron-left" class="w-4 h-4"></i>
+              </button>
+              <span class="text-xs font-bold text-slate-400">${activeMilestoneIndex + 1} of ${journeyMilestones.length}</span>
+              <button type="button" onclick="selectMilestone(${(activeMilestoneIndex + 1) % journeyMilestones.length})" class="p-2.5 rounded-xl bg-navy-950 hover:bg-slate-800 border border-slate-800 text-slate-300 hover:text-white transition-colors" title="Next Milestone">
+                <i data-lucide="chevron-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-5">
+            <div>
+              <span class="text-[10px] font-bold uppercase tracking-widest text-blue-400 block mb-1">KEY RESPONSIBILITY & EXECUTION</span>
+              <p class="text-sm sm:text-base text-slate-200 leading-relaxed">${active.responsibility}</p>
+            </div>
+            <div>
+              <span class="text-[10px] font-bold uppercase tracking-widest text-blue-400 block mb-1">PROFESSIONAL SIGNIFICANCE</span>
+              <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">${active.significance}</p>
+            </div>
+            <div>
+              <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400 block mb-2">SKILLS DEVELOPED</span>
+              <div class="flex flex-wrap gap-2">
+                ${active.skills.map(s => `<span class="px-3 py-1 rounded-lg bg-navy-950 border border-slate-800 text-xs font-medium text-slate-200">${s}</span>`).join('')}
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+      lucide.createIcons();
+    }
+
+    function selectMilestone(idx) {
+      activeMilestoneIndex = idx;
+      renderJourney();
+    }
+
+    // ==================== SECTION 6: INTERACTIVE SKILLS UNIVERSE ====================
+    const skillsList = [
+      {
+        name: 'Financial Modeling',
+        sub: '3-Statement Forecasting & Valuation',
+        cat: 'finance',
+        icon: 'trending-up',
+        evidenceTitle: 'CFI Corporate Finance & LinkedIn Financial Modeling',
+        evidenceDetail: 'Completed the 11-hour CFI Corporate Finance Foundations Professional Certificate and Financial Modeling & Forecasting Financial Statements coursework, applying income statement, balance sheet, and cash flow forecasting in Excel.'
+      },
+      {
+        name: 'MS Excel (Advanced)',
+        sub: 'Data Analysis & Corporate Finance',
+        cat: 'finance',
+        icon: 'table-2',
+        evidenceTitle: 'Certified Excel Data Analysis & Financial Workflows',
+        evidenceDetail: 'Verified through LinkedIn Learning\'s "Learning Excel: Data Analysis (2025)" and "Excel for Corporate Finance Professionals" certifications, utilizing pivot tables, lookup formulas, and financial functions.'
+      },
+      {
+        name: 'Power BI',
+        sub: 'Interactive KPI Dashboards & DAX',
+        cat: 'finance',
+        icon: 'bar-chart-3',
+        evidenceTitle: 'PEOPLE CONNECT Analytics Dashboard & IIM Calcutta Training',
+        evidenceDetail: 'Applied KPI structuring and visual data modeling principles in the PEOPLE CONNECT dashboard and 3-day offline Business Analytics training with E-Cell IIM Calcutta.'
+      },
+      {
+        name: 'Tableau',
+        sub: 'Visual Analytics & Business Storytelling',
+        cat: 'finance',
+        icon: 'pie-chart',
+        evidenceTitle: 'Business Intelligence & Visual Reporting',
+        evidenceDetail: 'Used visual storytelling frameworks to translate multi-department operational metrics and financial ratios into clear executive charts.'
+      },
+      {
+        name: 'Financial Statement Analysis',
+        sub: 'Ratio Diagnostics & BFSI Foundations',
+        cat: 'finance',
+        icon: 'landmark',
+        evidenceTitle: 'B.Com Finance (8.2 CGPA) & Bajaj Finserv Programme',
+        evidenceDetail: 'Built strong accounting and banking fundamentals during B.Com Finance at Providence Women\'s College and Bajaj Finserv\'s Banking, Finance & Insurance certificate program.'
+      },
+      {
+        name: 'Digital Marketing',
+        sub: 'Social Campaigns & Audience Outreach',
+        cat: 'marketing',
+        icon: 'megaphone',
+        evidenceTitle: '5-Month Internship at Networkz Systems, Kozhikode',
+        evidenceDetail: 'Planned and executed digital marketing campaigns, content calendars, and audience targeting strategies during a 5-month industry internship (Aug–Dec 2023).'
+      },
+      {
+        name: 'Brand Positioning',
+        sub: 'Segmentation & Commercial Strategy',
+        cat: 'marketing',
+        icon: 'sparkles',
+        evidenceTitle: 'BRANDSELL Commercial Positioning Project',
+        evidenceDetail: 'Evaluated customer segmentation, value proposition differentiation, and retail channel positioning for the BRANDSELL academic project.'
+      },
+      {
+        name: 'Case Study Analysis',
+        sub: 'Retail Growth & Issue-Tree Diagnostics',
+        cat: 'marketing',
+        icon: 'file-search',
+        evidenceTitle: 'Naturals (BSmart App) & Case Craft Competitions',
+        evidenceDetail: 'Submitted corporate strategy solutions for Naturals on the BSmart platform and competed in the Case Craft strategy challenge.'
+      },
+      {
+        name: 'AI in Marketing',
+        sub: 'Predictive Consumer Insights',
+        cat: 'marketing',
+        icon: 'cpu',
+        evidenceTitle: 'NPTEL AI in Marketing Coursework',
+        evidenceDetail: 'Explored data-driven customer targeting, campaign personalization, and marketing analytics tools through NPTEL certification.'
+      },
+      {
+        name: 'Student Leadership',
+        sub: 'NSS Secretary & +2 School Leader',
+        cat: 'leadership',
+        icon: 'flag',
+        evidenceTitle: 'Elected College NSS Secretary & +2 School Leader',
+        evidenceDetail: 'Mobilized student volunteers for Project Disha (with Tata Elxsi & NSS Kerala), coordinated SAMRAKSHA \'24 state camp participation, and represented the student body as +2 School Leader.'
+      },
+      {
+        name: 'Computer Applications (DCA)',
+        sub: 'Office Automation & Databases',
+        cat: 'leadership',
+        icon: 'monitor',
+        evidenceTitle: 'SCOLE-Kerala Diploma in Computer Application (Grade A)',
+        evidenceDetail: 'Earned Grade A in the state-certified DCA examination (Reg. No: 81916), covering spreadsheets, databases, and office productivity tools.'
+      },
+      {
+        name: 'Executive Communication',
+        sub: 'Presentations & Stakeholder Liaison',
+        cat: 'leadership',
+        icon: 'message-square',
+        evidenceTitle: 'All Kerala Best Manager S11 & XPLORE \'26',
+        evidenceDetail: 'Demonstrated structured presentation and interpersonal skills across management fests, NSS camps, and case study pitches.'
+      }
+    ];
+
+    let activeSkillCategory = 'all';
+    let selectedSkillName = 'Financial Modeling';
+
+    function renderSkills() {
+      const grid = document.getElementById('skills-universe-grid');
+      const evidencePanel = document.getElementById('skill-evidence-panel');
+      if (!grid || !evidencePanel) return;
+
+      const filtered = activeSkillCategory === 'all'
+        ? skillsList
+        : skillsList.filter(s => s.cat === activeSkillCategory);
+
+      // Ensure selectedSkillName is visible in current filter; otherwise pick first item
+      if (!filtered.some(s => s.name === selectedSkillName) && filtered.length > 0) {
+        selectedSkillName = filtered[0].name;
+      }
+
+      grid.innerHTML = filtered.map(s => {
+        const isSelected = s.name === selectedSkillName;
+        return `
+          <button
+            type="button"
+            onclick="selectSkill('${s.name.replace(/'/g, "\\'")}')"
+            class="text-left rounded-2xl p-4 flex items-center gap-3.5 transition-all border ${
+              isSelected
+                ? 'bg-blue-600 text-white border-blue-600 shadow-lg shadow-blue-600/25 -translate-y-0.5'
+                : 'bg-white text-slate-900 border-slate-200 hover:border-blue-400 hover:shadow-md'
+            }"
+          >
+            <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${
+              isSelected ? 'bg-white/20 text-white' : 'bg-blue-50 text-blue-600'
+            }">
+              <i data-lucide="${s.icon}" class="w-5 h-5"></i>
+            </div>
+            <div class="min-w-0">
+              <h4 class="text-sm font-display font-bold truncate ${isSelected ? 'text-white' : 'text-slate-900'}">${s.name}</h4>
+              <p class="text-[11px] truncate mt-0.5 ${isSelected ? 'text-blue-100' : 'text-slate-500'}">${s.sub}</p>
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      const activeSkillObj = skillsList.find(s => s.name === selectedSkillName) || filtered[0];
+      if (activeSkillObj) {
+        evidencePanel.innerHTML = `
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="space-y-1.5">
+              <div class="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-widest text-blue-400">
+                <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                <span>APPLIED EVIDENCE FOR: ${activeSkillObj.name.toUpperCase()}</span>
+              </div>
+              <h4 class="text-lg font-display font-bold text-white">${activeSkillObj.evidenceTitle}</h4>
+              <p class="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-3xl">${activeSkillObj.evidenceDetail}</p>
+            </div>
+            <span class="self-start md:self-center px-3.5 py-1.5 rounded-xl bg-navy-950 border border-slate-700 text-[11px] font-bold uppercase tracking-wider text-blue-400 shrink-0">
+              Verified in Portfolio
+            </span>
+          </div>
+        `;
+      }
+      lucide.createIcons();
+    }
+
+    function selectSkill(skillName) {
+      selectedSkillName = skillName;
+      renderSkills();
+    }
+
+    // Attach filter tab click listeners
+    document.querySelectorAll('#skill-tabs .skill-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#skill-tabs .skill-tab').forEach(b => {
+          b.classList.remove('bg-blue-600', 'text-white', 'shadow-sm');
+          b.classList.add('text-slate-600');
+        });
+        btn.classList.add('bg-blue-600', 'text-white', 'shadow-sm');
+        btn.classList.remove('text-slate-600');
+        activeSkillCategory = btn.getAttribute('data-cat');
+        renderSkills();
+      });
+    });
+
+    // ==================== SECTION 8: CURATED CERTIFICATIONS & DETAILS ====================
+    const featuredCertifications = [
+      {
+        id: 'cfi-finance',
+        badge: 'CORPORATE FINANCE',
+        title: 'CFI Corporate Finance Foundations Professional Certificate',
+        issuer: 'Corporate Finance Institute (CFI) & LinkedIn Learning',
+        date: 'Nov 30, 2026 • 11 hrs 6 mins',
+        credId: 'ID: 08adbdc51688745b3079d01c101cff7a5ac0802a4b14fe30beb3369287bd6ce4',
+        desc: 'Comprehensive learning path covering Corporate Finance, Financial Statement Analysis, and Microsoft Excel modeling.'
+      },
+      {
+        id: 'iim-calcutta',
+        badge: 'BUSINESS ANALYTICS',
+        title: 'Business Analytics Training Program',
+        issuer: 'E-Cell IIM Calcutta & Makeintern',
+        date: 'Aug 6–8, 2024 • 3-Day Offline Program',
+        credId: 'Providence Women\'s College (Autonomous)',
+        desc: 'Intensive hands-on training in business data interpretation, KPI evaluation, and structured analytical decision-making.'
+      },
+      {
+        id: 'bajaj-finserv',
+        badge: 'BANKING, FINANCE & HR',
+        title: 'Certificate Programme in Banking, Finance & Insurance',
+        issuer: 'Bajaj Finserv Limited',
+        date: 'Completed • BFSI Sector Workshop',
+        credId: 'Certificate ID: BFSA70102',
+        desc: 'Industry-led workshop covering BFSI operational frameworks, financial product structures, and organizational workflows.'
+      },
+      {
+        id: 'financial-modeling',
+        badge: 'FINANCIAL MODELING',
+        title: 'Financial Modeling and Forecasting Financial Statements',
+        issuer: 'LinkedIn Learning',
+        date: 'Nov 19, 2026 • 3 hrs 31 mins',
+        credId: 'ID: 80bf18f241fc5a83d253c20906fb443142640eceaeadae01a0f9319ced3807d7',
+        desc: 'Built dynamic 3-statement financial projections, revenue drivers, and scenario forecasting schedules in Excel.'
+      },
+      {
+        id: 'excel-suite',
+        badge: 'EXCEL & DATA ANALYTICS',
+        title: 'Excel for Corporate Finance & Data Analysis (2025)',
+        issuer: 'LinkedIn Learning (Dual Certification)',
+        date: 'Nov 19–20, 2026 • 7+ hrs Combined',
+        credId: 'IDs: ceb4d367b11c... & 58a39b3d4168...',
+        desc: 'Mastered corporate finance spreadsheet modeling, pivot analytics, statistical summaries, and automated reporting.'
+      },
+      {
+        id: 'scole-dca',
+        badge: 'TECHNICAL DIPLOMA',
+        title: 'Diploma in Computer Application (DCA) — Grade A',
+        issuer: 'SCOLE-Kerala • Govt. of Kerala',
+        date: 'Aug / Oct 2023 • Grade A',
+        credId: 'Reg. No: 81916 • Cert: 0009006',
+        desc: 'State-certified diploma in computer applications, spreadsheet processing, database fundamentals, and office automation.'
+      }
+    ];
+
+    const allCertificateDetails = {
+      'cfi-finance': featuredCertifications[0],
+      'iim-calcutta': featuredCertifications[1],
+      'bajaj-finserv': featuredCertifications[2],
+      'financial-modeling': featuredCertifications[3],
+      'excel-suite': featuredCertifications[4],
+      'scole-dca': featuredCertifications[5],
+      'networkz-intern': {
+        badge: 'CORPORATE INTERNSHIP CERTIFICATE',
+        title: 'Digital Marketing Internship Certificate',
+        issuer: 'Networkz Systems, Kozhikode (ISO 9001:2015 Certified)',
+        date: 'August 2023 – December 2023 (Academic Year 2023–2024)',
+        credId: 'Verified Internship Completion',
+        desc: 'Successfully completed a 5-month industry internship in Digital Marketing at Networkz Systems, Kozhikode, covering campaign execution, social media outreach, and SEO fundamentals.'
+      },
+      'project-disha': {
+        badge: 'SOCIAL LEADERSHIP & VOLUNTEERING',
+        title: 'Certificate of Volunteership — Project Disha',
+        issuer: 'Insight for Innovation, NSS Kerala State Cell & Tata Elxsi',
+        date: 'September 1, 2023 – February 29, 2024',
+        credId: 'Signed by State NSS Officer & CEO, Insight for Innovation',
+        desc: 'Awarded for dedicated social work volunteering as part of Project Disha — Integrated Educational Support Programme through Providence Women\'s College NSS Unit.'
+      },
+      'samraksha': {
+        badge: 'STATE LEVEL LEADERSHIP CAMP',
+        title: 'SAMRAKSHA \'24 — State Level Leadership Camp',
+        issuer: 'National Service Scheme (NSS), Govt. of Kerala & University of Calicut',
+        date: 'October 9–13, 2024 • Sree Gokulam Convention Center, Kozhikode',
+        credId: '5-Day Residential Leadership Camp',
+        desc: 'Recognized for volunteering and service in the 5-day Residential State Level Leadership Camp on Futuristic Emergency Preparedness.'
+      },
+      'nss-nature': {
+        badge: 'NSS RESIDENTIAL CAMP',
+        title: '3-Day Residential Nature Conservation & Cleaning Camp',
+        issuer: 'NSS — University of Calicut & MES College Chathamangalam',
+        date: 'February 9–11, 2024',
+        credId: 'Verified NSS Volunteer Certificate',
+        desc: 'Completed 3 days of residential environmental awareness, sustainability advocacy, and community cleanliness activities.'
+      },
+      'nptel-ai': {
+        badge: 'MARKETING ANALYTICS',
+        title: 'AI in Marketing',
+        issuer: 'NPTEL / SWAYAM',
+        date: 'Completed Coursework',
+        credId: 'Verified Academic Certification',
+        desc: 'Studied AI applications in customer segmentation, predictive consumer behavior, and digital marketing optimization.'
+      },
+      'yenepoya': {
+        badge: 'ACADEMIC OUTREACH PROGRAMME',
+        title: 'Emerging Trends in Higher Education & Career Guidance',
+        issuer: 'Yenepoya (Deemed to be University) & Providence Women\'s College',
+        date: 'January 14, 2026',
+        credId: 'NAAC-Supported Student Development Initiative',
+        desc: 'Participated in the NEP 2020 perspectives, emerging educational models, and industry-aligned career pathways workshop.'
+      }
+    };
+
+    function renderFeaturedCerts() {
+      const grid = document.getElementById('featured-certs-grid');
+      if (!grid) return;
+      grid.innerHTML = featuredCertifications.map(c => `
+        <div class="dark-card rounded-3xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-blue-600/20 text-blue-400 text-[10px] font-bold uppercase tracking-wider">${c.badge}</span>
+              <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400">
+                <i data-lucide="badge-check" class="w-3.5 h-3.5"></i> Verified
+              </span>
+            </div>
+            <h3 class="text-lg font-display font-bold text-white leading-snug">${c.title}</h3>
+            <p class="text-xs font-semibold text-blue-400 mt-1">${c.issuer}</p>
+            <p class="text-[11px] text-slate-400 mt-0.5">${c.date}</p>
+            <p class="mt-3 text-xs sm:text-sm text-slate-300 leading-relaxed">${c.desc}</p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-800 flex items-center justify-between gap-2">
+            <span class="text-[10px] font-mono text-slate-400 truncate max-w-[165px]" title="${c.credId}">${c.credId}</span>
+            <button type="button" onclick="openCertModal('${c.id}')" class="px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold transition-colors shrink-0">
+              View Details
+            </button>
+          </div>
+        </div>
+      `).join('');
+      lucide.createIcons();
+    }
+
+    // ==================== MODALS: PROJECT, CERTIFICATE & CV ====================
+    const projectDetails = {
+      'people-connect': {
+        badge: 'FEATURED BI & ANALYTICS PROJECT',
+        title: 'PEOPLE CONNECT — Enterprise Analytics Dashboard',
+        subtitle: 'Interactive KPI, Payroll & Operations Visualization • HTML / CSS / JS & Power BI Schema',
+        body: `
+          <div class="p-4 rounded-2xl bg-navy-950 border border-slate-800">
+            <strong class="text-blue-400 block text-xs uppercase tracking-wider mb-1">Business Problem</strong>
+            <p class="text-slate-300">Growing organizations often track payroll summaries, attendance trends, department headcount, and recruitment funnels across disconnected spreadsheets, slowing down management reviews.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-navy-950 border border-slate-800">
+            <strong class="text-blue-400 block text-xs uppercase tracking-wider mb-1">Methodology & Tools</strong>
+            <p class="text-slate-300">Designed a unified 5-module KPI architecture modeled on enterprise ERP workflows, featuring interactive department filters, cost-center breakdowns, and visual summary cards.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-navy-950 border border-slate-800">
+            <strong class="text-blue-400 block text-xs uppercase tracking-wider mb-1">Key Outcome</strong>
+            <p class="text-slate-300">Delivered a responsive, single-screen executive dashboard that consolidates 5+ operational modules with instant cohort filtering.</p>
+          </div>
+        `
+      },
+      'brandsell': {
+        badge: 'MARKETING & BRAND STRATEGY PROJECT',
+        title: 'BRANDSELL — Commercial Positioning & Go-To-Market Plan',
+        subtitle: 'Consumer Segmentation, Value Proposition & Retail Strategy',
+        body: `
+          <div class="p-4 rounded-2xl bg-navy-950 border border-slate-800">
+            <strong class="text-blue-400 block text-xs uppercase tracking-wider mb-1">Objective</strong>
+            <p class="text-slate-300">Build a structured brand positioning and commercial launch roadmap for a competitive consumer product category.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-navy-950 border border-slate-800">
+            <strong class="text-blue-400 block text-xs uppercase tracking-wider mb-1">Analytical Approach</strong>
+            <p class="text-slate-300">Conducted target audience segmentation, competitor pricing comparisons, and multi-channel digital promotion mapping.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-navy-950 border border-slate-800">
+            <strong class="text-blue-400 block text-xs uppercase tracking-wider mb-1">Outcome</strong>
+            <p class="text-slate-300">Produced an actionable go-to-market deck aligning brand messaging with high-conversion customer segments.</p>
+          </div>
+        `
+      },
+      'naturals': {
+        badge: 'BSMART CORPORATE CASE STUDY',
+        title: 'NATURALS — Retail Growth & Customer Retention Strategy',
+        subtitle: 'Submitted on BSmart App • Franchise Scalability & CLV Analysis',
+        body: `
+          <div class="p-4 rounded-2xl bg-navy-950 border border-slate-800">
+            <strong class="text-blue-400 block text-xs uppercase tracking-wider mb-1">Case Context</strong>
+            <p class="text-slate-300">Evaluated service retail expansion opportunities, franchise unit economics, and repeat-visit retention levers for Naturals.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-navy-950 border border-slate-800">
+            <strong class="text-blue-400 block text-xs uppercase tracking-wider mb-1">Strategic Recommendations</strong>
+            <p class="text-slate-300">Proposed tiered loyalty memberships, localized digital outreach in tier-2 cities, and service-bundle cross-selling to lift customer lifetime value.</p>
+          </div>
+        `
+      },
+      'case-craft': {
+        badge: 'STRATEGY CASE COMPETITION',
+        title: 'CASE CRAFT — Financial & Operational Diagnostics',
+        subtitle: 'Root-Cause Issue Trees & Margin Trade-Off Evaluation',
+        body: `
+          <div class="p-4 rounded-2xl bg-navy-950 border border-slate-800">
+            <strong class="text-blue-400 block text-xs uppercase tracking-wider mb-1">Challenge Scope</strong>
+            <p class="text-slate-300">Diagnosed revenue stagnation and cost-structure inefficiencies in a simulated corporate turnaround scenario.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-navy-950 border border-slate-800">
+            <strong class="text-blue-400 block text-xs uppercase tracking-wider mb-1">Methodology</strong>
+            <p class="text-slate-300">Applied MECE issue trees, contribution margin sensitivity checks, and phased implementation milestones for executive presentation.</p>
+          </div>
+        `
+      }
+    };
+
+    const uModal = document.getElementById('universal-modal');
+
+    function openProjectModal(key) {
+      const p = projectDetails[key];
+      if (!p) return;
+      document.getElementById('um-badge').textContent = p.badge;
+      document.getElementById('um-title').textContent = p.title;
+      document.getElementById('um-subtitle').textContent = p.subtitle;
+      document.getElementById('um-body').innerHTML = p.body;
+      uModal.classList.remove('hidden');
+      uModal.classList.add('flex');
+      lucide.createIcons();
+    }
+
+    function openCertModal(certId) {
+      const c = allCertificateDetails[certId];
+      if (!c) return;
+      document.getElementById('um-badge').textContent = c.badge;
+      document.getElementById('um-title').textContent = c.title;
+      document.getElementById('um-subtitle').textContent = c.issuer;
+      document.getElementById('um-body').innerHTML = `
+        <div class="p-4 rounded-2xl bg-navy-950 border border-slate-800 space-y-2">
+          <div class="flex flex-wrap justify-between gap-2 text-xs">
+            <span class="text-slate-400">Timeline / Status: <strong class="text-white">${c.date}</strong></span>
+            <span class="text-blue-400 font-mono">${c.credId}</span>
+          </div>
+          <p class="text-slate-300 pt-2 border-t border-slate-800">${c.desc}</p>
+        </div>
+      `;
+      uModal.classList.remove('hidden');
+      uModal.classList.add('flex');
+      lucide.createIcons();
+    }
+
+    function openResumeModal() {
+      document.getElementById('um-badge').textContent = 'CURRICULUM VITAE SNAPSHOT';
+      document.getElementById('um-title').textContent = 'Nayana M.M — Resume';
+      document.getElementById('um-subtitle').textContent = 'MBA Candidate (Finance & Marketing) • B.Com Finance (8.2 CGPA) • nayanamm36@gmail.com';
+      document.getElementById('um-body').innerHTML = `
+        <div class="space-y-3 text-xs sm:text-sm">
+          <div class="p-4 rounded-2xl bg-navy-950 border border-slate-800">
+            <strong class="text-blue-400 block mb-1 uppercase text-xs tracking-wider">Education</strong>
+            <p>• <strong>MBA (Finance & Marketing)</strong> — Lovely Professional University, Punjab (2026–2028)</p>
+            <p>• <strong>B.Com in Finance (8.2 CGPA)</strong> — Providence Women's College (Autonomous), Calicut University (2022–2025)</p>
+            <p>• <strong>Diploma in Computer Application (Grade A)</strong> — SCOLE-Kerala, Govt. of Kerala (2023)</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-navy-950 border border-slate-800">
+            <strong class="text-blue-400 block mb-1 uppercase text-xs tracking-wider">Experience & Leadership</strong>
+            <p>• <strong>Digital Marketing Intern</strong> — Networkz Systems, Kozhikode (Aug–Dec 2023)</p>
+            <p>• <strong>NSS Secretary</strong> — Providence Women's College (Led Project Disha with Tata Elxsi & SAMRAKSHA '24)</p>
+            <p>• <strong>School Leader</strong> — Higher Secondary (+2) Student Council</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-navy-950 border border-slate-800">
+            <strong class="text-blue-400 block mb-1 uppercase text-xs tracking-wider">Projects & Verified Certifications</strong>
+            <p>• <strong>Projects:</strong> PEOPLE CONNECT Analytics Dashboard, BRANDSELL, Naturals (BSmart Case), Case Craft</p>
+            <p>• <strong>Certifications:</strong> CFI Corporate Finance Foundations, IIM Calcutta E-Cell Business Analytics, Bajaj Finserv Banking & Finance, LinkedIn Learning Financial Modeling & Excel, NPTEL AI in Marketing</p>
+          </div>
+        </div>
+        <div class="pt-2">
+          <button type="button" onclick="window.print()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-blue-400 text-xs font-bold border border-slate-700">
+            <i data-lucide="printer" class="w-4 h-4"></i> Print / Save as PDF
+          </button>
+        </div>
+      `;
+      uModal.classList.remove('hidden');
+      uModal.classList.add('flex');
+      lucide.createIcons();
+    }
+
+    function closeUniversalModal() {
+      uModal.classList.add('hidden');
+      uModal.classList.remove('flex');
+    }
+
+    // ==================== PORTRAIT UPLOAD & LINK CUSTOMIZATION ====================
+    function handlePhotoUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const dataUrl = e.target.result;
+        document.getElementById('hero-portrait-img').src = dataUrl;
+        try { localStorage.setItem('nayana_portrait_v2', dataUrl); } catch (err) {}
+        showToast('Profile photo updated!');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    const editModal = document.getElementById('edit-modal');
+    function openEditModal() {
+      document.getElementById('edit-linkedin').value = document.getElementById('card-linkedin').href;
+      document.getElementById('edit-bsmart').value = document.getElementById('card-bsmart').href;
+      document.getElementById('edit-dashboard').value = document.getElementById('card-dashboard').href;
+      document.getElementById('edit-email').value = document.getElementById('contact-email-text').textContent;
+      editModal.classList.remove('hidden');
+      editModal.classList.add('flex');
+    }
+    function closeEditModal() {
+      editModal.classList.add('hidden');
+      editModal.classList.remove('flex');
+    }
+
+    function applyLinks(links) {
+      if (links.linkedin) {
+        ['hero-linkedin', 'card-linkedin', 'footer-linkedin-btn'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.href = links.linkedin;
+        });
+      }
+      if (links.bsmart) {
+        ['hero-bsmart', 'card-bsmart'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.href = links.bsmart;
+        });
+      }
+      if (links.dashboard) {
+        const dashEl = document.getElementById('card-dashboard');
+        if (dashEl) {
+          dashEl.href = links.dashboard;
+          if (links.dashboard.startsWith('http')) dashEl.target = '_blank';
+        }
+      }
+      if (links.email) {
+        document.getElementById('contact-email-text').textContent = links.email;
+        document.getElementById('mailto-btn').href = 'mailto:' + links.email + '?subject=Portfolio%20Inquiry%20-%20Nayana%20M.M';
+      }
+    }
+
+    function saveProfileLinks() {
+      const links = {
+        linkedin: document.getElementById('edit-linkedin').value.trim(),
+        bsmart: document.getElementById('edit-bsmart').value.trim(),
+        dashboard: document.getElementById('edit-dashboard').value.trim(),
+        email: document.getElementById('edit-email').value.trim()
+      };
+      applyLinks(links);
+      try { localStorage.setItem('nayana_links_v2', JSON.stringify(links)); } catch (err) {}
+      closeEditModal();
+      showToast('Profile links saved!');
+    }
+
+    function copyUrl(elId, name) {
+      const url = document.getElementById(elId).href;
+      copyTextToClipboard(url, `${name} URL copied!`);
+    }
+
+    function copyEmailAddress() {
+      const email = document.getElementById('contact-email-text').textContent.trim();
+      copyTextToClipboard(email, 'Email copied: ' + email);
+    }
+
+    function copyTextToClipboard(text, toastMessage) {
+      const input = document.createElement('input');
+      input.value = text;
+      document.body.appendChild(input);
+      input.select();
+      document.execCommand('copy');
+      document.body.removeChild(input);
+      showToast(toastMessage);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-text').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3000);
+    }
+
+    document.getElementById('inquiry-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const sender = document.getElementById('inq-name').value.trim();
+      const topic = document.getElementById('inq-topic').value;
+      this.reset();
+      showToast(`Thank you ${sender}! Inquiry regarding "${topic}" recorded.`);
+    });
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        closeUniversalModal();
+        closeEditModal();
+      }
+    });
+
+    // Initialize all dynamic sections on load
+    window.addEventListener('DOMContentLoaded', () => {
+      renderJourney();
+      renderSkills();
+      renderFeaturedCerts();
+      try {
+        const savedPhoto = localStorage.getItem('nayana_portrait_v2');
+        if (savedPhoto) {
+          document.getElementById('hero-portrait-img').src = savedPhoto;
+        }
+        const savedLinks = JSON.parse(localStorage.getItem('nayana_links_v2'));
+        if (savedLinks) applyLinks(savedLinks);
+      } catch (err) {}
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
